@@ -1,31 +1,23 @@
-# Tarea 1: M-Tree
+# CC4102 · Construcción de M-Tree
 
-Este proyecto implementa dos métodos para construir un árbol métrico (M-Tree) en C. Un M-Tree es un árbol balanceado utilizado para indexar datos basados en métricas, permitiendo búsquedas eficientes. Los dos métodos implementados son el método Ciaccia-Patella (CP) y el método Sexton-Swinbank (SS). El lenguaje de programación a utilizar fue C.
+Un M-Tree organiza objetos según sus distancias para facilitar búsquedas por similitud. Este proyecto compara dos métodos de construcción en C++.
 
-# Estrucutra del Repositorio
-```
-logaritmos-tarea1/
-│
-├── ciaccia-patella/         # Código Ciaccia-Patella 
-│   ├── output/
-│   ├── ciaccia-patella.hpp
-│   ├── experiment_cp.cpp 
-│   └── mtree_cp.hpp
-│
-├── sexton-swinbank/         # Código Sexton-Swinbank
-│   ├── output/
-│   ├── experiment_ss.cpp 
-│   ├── mtree_ss.hpp 
-│   └── sexton-swinbank.hpp
-│
-├── README.md                
-└── tarea1logaritmos.pdf     # Enunciado
+| Método | Implementación | Resultados originales |
+| --- | --- | --- |
+| Ciaccia-Patella | [Código](src/ciaccia-patella/) | [Mediciones](results/ciaccia_patella_output.txt) |
+| Sexton-Swinbank | [Código](src/sexton-swinbank/) | [Mediciones](results/sexton_swinbanck_output.txt) |
+
+[Documentos de la entrega](docs/)
+
+## Compilar y ejecutar
+
+Con Make y C++17, desde la raíz del repositorio, ejecuta
+
+```sh
+make
+cd build
+./experiment_cp
+./experiment_ss
 ```
 
-# Requisitos
-Para compilar y ejecutar este proyecto, se necesita un compilador de C++ que soporte C++11 o superior. No se requieren bibliotecas externas adicionales.
-
-# Compilación y Ejecución
-Se recomienda utilizar un entorno de desarrollo integrado (IDE) como Visual Studio Code, CLion, o cualquier otro IDE que soporte C++.
-
-Una vez abierto el proyecto en el IDE, navegue al método deseado y ejecute el archivo ```experiement_cp.cpp``` para el método Ciaccia-Patella y ```experiement_ss.cpp``` para Sexton-Swinbanck, los resultados serán guardados en ```ciaccia_patella_output.txt``` y ```sexton_swinbanck_output.txt``` respectivamente.
+Cada ejecución reemplaza el archivo de salida del método en el directorio actual. Ejecuta los programas desde `build/` para conservar las mediciones de `results/`.

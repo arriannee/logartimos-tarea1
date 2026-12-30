@@ -1,0 +1,7 @@
+build/
+*.exe
+*.o
+.idea/
+.vscode/
+.DS_Store
+.ipynb_checkpoints/
